@@ -1,29 +1,9 @@
 const details = [
-  {
-    title: "Hand-Stitched Interiors",
-    image:
-      "https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?q=80&w=700&auto=format&fit=crop"
-  },
-  {
-    title: "Coilover Suspension",
-    image:
-      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=700&auto=format&fit=crop"
-  },
-  {
-    title: "Vintage Feel. Modern Control.",
-    image:
-      "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=700&auto=format&fit=crop"
-  },
-  {
-    title: "Factory Quality Paint",
-    image:
-      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=700&auto=format&fit=crop"
-  },
-  {
-    title: "LS3 Power Reliability",
-    image:
-      "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=700&auto=format&fit=crop"
-  }
+  ["Hand-Stitched Interiors", "/images/hero-tan-rustic.png"],
+  ["Coilover Suspension", "/images/photo-03-tan-hero.png"],
+  ["Vintage Feel. Modern Control.", "/images/hero-blue-final.png"],
+  ["Factory Quality Paint", "/images/photo-02-blue-hero.png"],
+  ["LS3 Power Reliability", "/images/hero-blue-wide.png"]
 ];
 
 export default function Details() {
@@ -38,11 +18,11 @@ export default function Details() {
       </div>
 
       <div className="details-grid">
-        {details.map((item) => (
-          <article className="detail-card" key={item.title}>
-            <img src={item.image} alt={item.title} />
+        {details.map(([title, image]) => (
+          <article className="detail-card" key={title}>
+            <img src={image} alt={title} />
             <div />
-            <h3>{item.title}</h3>
+            <h3>{title}</h3>
           </article>
         ))}
       </div>

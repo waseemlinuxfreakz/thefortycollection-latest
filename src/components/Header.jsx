@@ -1,13 +1,13 @@
 export default function Header() {
   return (
     <header className="site-header">
-      <div className="brand">
-        <div className="logo-shield">40</div>
-        <div className="brand-copy">
-          <div className="brand-name">THE FORTY</div>
+      <a href="#" className="brand">
+        <img src="/images/brass-shield-polished.png" alt="40 logo" className="brand-logo" />
+        <div>
+          <div className="brand-title">THE FORTY</div>
           <div className="brand-sub">COLLECTION</div>
         </div>
-      </div>
+      </a>
 
       <nav className="main-nav">
         <a href="#inventory">Inventory</a>
@@ -17,7 +17,7 @@ export default function Header() {
         <a href="#journal">Journal</a>
       </nav>
 
-      <a href="#commission" className="header-cta">Commission a Build</a>
+      <a href="#commission" className="nav-cta">Commission a Build</a>
     </header>
   );
 }

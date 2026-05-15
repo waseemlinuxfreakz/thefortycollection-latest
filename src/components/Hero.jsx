@@ -8,16 +8,11 @@ export default function Hero() {
 
   return (
     <section className="hero">
-      <img
-        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2400&auto=format&fit=crop"
-        alt="Blue Toyota Land Cruiser FJ40"
-        className="hero-image"
-      />
-
+      <img src="/images/hero-blue-wide.png" alt="Blue FJ40" className="hero-image" />
       <div className="hero-overlay" />
 
       <div className="hero-inner">
-        <div className="hero-content">
+        <div className="hero-copy-block">
           <p className="eyebrow">Vintage Soul. Modern Engineering.</p>
 
           <h1>
@@ -30,12 +25,11 @@ export default function Hero() {
             <span>Compromise.</span>
           </h1>
 
-          <div className="hero-line" />
+          <div className="gold-line" />
 
-          <p className="hero-copy">
-            We re-engineer the Toyota Land Cruiser FJ40 from the ground up on a
-            chassis we build ourselves at Rolling 40. Six builds a year. Built
-            in East Fort Lauderdale.
+          <p className="hero-text">
+            We re-engineer the Toyota Land Cruiser FJ40 from the ground up on a chassis we build ourselves at Rolling 40.
+            Six builds a year. Built in East Fort Lauderdale.
           </p>
 
           <div className="hero-actions">
@@ -44,21 +38,17 @@ export default function Hero() {
           </div>
         </div>
 
-        <aside className="build-card">
-          <div className="build-card-head">
+        <aside className="spec-card">
+          <div className="spec-head">
             <strong>02</strong>
-            <span>
-              Currently
-              <br />
-              Available
-            </span>
+            <span>Currently<br />Available</span>
           </div>
 
-          <p className="build-label">Build Specs</p>
+          <p className="spec-title">Build Specs</p>
 
           {specs.map(([label, value]) => (
-            <div className="build-row" key={label}>
-              <div className="build-icon">◎</div>
+            <div className="spec-row" key={label}>
+              <div className="spec-icon">◎</div>
               <div>
                 <small>{label}</small>
                 <p>{value}</p>
@@ -66,7 +56,7 @@ export default function Hero() {
             </div>
           ))}
 
-          <div className="built-note">Built to drive. Built to last.</div>
+          <p className="built-note">Built to drive. Built to last.</p>
         </aside>
       </div>
     </section>

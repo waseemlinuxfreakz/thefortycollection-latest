@@ -1,10 +1,9 @@
-const inventory = [
+const vehicles = [
   {
     no: "001",
     code: "FJ40 / 001",
     title: "The Sky Blue",
-    image:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1800&auto=format&fit=crop",
+    image: "/images/photo-02-blue-hero.png",
     specs: [
       ["1973 FJ40", "Body"],
       ["Rolling 40 Coilover", "Chassis"],
@@ -15,8 +14,7 @@ const inventory = [
     no: "002",
     code: "FJ40 / 002",
     title: "The Desert Tan",
-    image:
-      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1800&auto=format&fit=crop",
+    image: "/images/hero-tan-rustic.png",
     specs: [
       ["1974 FJ40", "Body"],
       ["Rolling 40 Coilover", "Chassis"],
@@ -33,29 +31,29 @@ export default function Inventory() {
           <p className="eyebrow">01 / Available Now</p>
           <h2>The Current Pair.</h2>
         </div>
-        <a href="#inventory" className="text-link">View All Inventory <span>→</span></a>
+        <a href="#inventory" className="section-link">View All Inventory <span>→</span></a>
       </div>
 
       <div className="inventory-grid">
-        {inventory.map((car) => (
-          <article className="vehicle-card" key={car.no}>
-            <img src={car.image} alt={car.title} />
-            <div className="vehicle-overlay" />
-            <div className="vehicle-number">{car.no}</div>
-            <div className="vehicle-status"><span /> Available</div>
+        {vehicles.map((vehicle) => (
+          <article className="vehicle-card" key={vehicle.no}>
+            <img src={vehicle.image} alt={vehicle.title} />
+            <div className="vehicle-shade" />
+            <div className="vehicle-watermark">{vehicle.no}</div>
+            <div className="vehicle-status"><span />Available</div>
 
-            <div className="vehicle-info">
-              <p>{car.code}</p>
-              <h3>{car.title}</h3>
+            <div className="vehicle-content">
+              <p>{vehicle.code}</p>
+              <h3>{vehicle.title}</h3>
 
               <div className="vehicle-specs">
-                {car.specs.map(([value, label]) => (
+                {vehicle.specs.map(([value, label]) => (
                   <div key={value}>
                     <strong>{value}</strong>
                     <small>{label}</small>
                   </div>
                 ))}
-                <a href="#build">View Build <span>→</span></a>
+                <a href="#">View Build <span>→</span></a>
               </div>
             </div>
           </article>

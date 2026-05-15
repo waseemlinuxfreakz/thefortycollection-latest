@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "The Forty Collection — Re-engineered FJ40 Land Cruisers",
-  description: "Luxury FJ40 Land Cruiser redesign mockup built with Next.js."
+  title: "The Forty Collection",
+  description: "Re-engineered FJ40 Land Cruisers"
 };
 
 export default function RootLayout({ children }) {

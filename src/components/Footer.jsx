@@ -9,14 +9,11 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-brand">
-        <div className="logo-shield small">40</div>
+        <img src="/images/brass-shield-polished.png" alt="40 logo" className="footer-logo" />
         <div>
-          <div className="brand-name">THE FORTY</div>
+          <div className="brand-title">THE FORTY</div>
           <div className="brand-sub">COLLECTION</div>
-          <p>
-            Vintage Toyota bodies. Modern engineering. Built one at a time.
-            Built to last forever.
-          </p>
+          <p>Vintage Toyota bodies. Modern engineering. Built one at a time. Built to last forever.</p>
         </div>
       </div>
 
